@@ -1,8 +1,6 @@
-# Arène des Flux : version simple
+# Arène des Flux 
 
-Duel 1 contre 1 sur une seule voie : vous jouez Sélène contre une Sélène
-contrôlée par l'IA. Le premier à 5 éliminations gagne. Pas de tours, de sbires,
-d'expérience, d'or ni de réseau.
+Duel 1 contre 1 sur une seule voie :1v1 face à l'IA. 
 
 ## Lancer
 
